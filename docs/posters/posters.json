@@ -36,7 +36,35 @@
         "intencje i HTTP",
         "dziennik wykonań"
       ],
-      "meta": "Android 10 lub nowszy"
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "A phone that *does it by itself*",
+        "lead": "Build a recipe: when something happens and the conditions are met, the phone runs the actions one by one. No programming.",
+        "features": [
+          "16 triggers",
+          "14 conditions",
+          "27 actions",
+          "variables in texts",
+          "intents and HTTP",
+          "run log"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "Routines"
+          },
+          {
+            "caption": "Editor"
+          },
+          {
+            "caption": "Templates"
+          },
+          {
+            "caption": "Triggers"
+          }
+        ]
+      }
     },
     {
       "platform": "windows",
@@ -65,7 +93,35 @@
         "integracje HTTP",
         "dziennik wykonań"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Windows that *does it by itself*",
+        "lead": "Event, condition, action – schedules, apps, files, power and keyboard shortcuts. 85 ready-made routines to start with.",
+        "features": [
+          "time and system triggers",
+          "keyboard shortcuts",
+          "sun: sunrise and sunset",
+          "variables",
+          "HTTP integrations",
+          "run log"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "85 ready-made templates"
+          },
+          {
+            "caption": "When… do…"
+          },
+          {
+            "caption": "Local HTTP server and CLI"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "automations: event · condition · action"
+  }
 }
