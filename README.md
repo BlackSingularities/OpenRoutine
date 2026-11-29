@@ -1,15 +1,28 @@
-# OpenRoutine
+<!-- header:start -->
+<h1 align="center">OpenRoutine</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenRoutine – Android" width="400">
-  <img src="docs/posters/windows.png" alt="OpenRoutine – Windows" width="400">
+  <a href="https://redzikowski.com/portfolio/openroutine"><img src="docs/readme/icon.png" alt="OpenRoutine" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/openroutine">redzikowski.com/portfolio/openroutine</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Graficzny automat dla telefonu: zdarzenie, warunek, akcja. Bez programowania i bez wysyłania danych.</strong><br>
+  <em>A visual automation tool for your phone: event, condition, action. No coding and no data leaving the device.</em>
+</p>
 
-<img src="artwork/app-icon.png" alt="OpenRoutine" width="128" />
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/openroutine"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenRoutine?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Szablony rutyn: wyzwalacze, warunki i akcje" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="OpenRoutine – Rutyny (Android)" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenRoutine – Edytor (Android)" width="260">
+</p>
+<!-- header:end -->
 
 **Graficzny automat dla Twoich aplikacji: zdarzenie → warunek → akcja.** Na początek pliki, harmonogramy i jawnie udostępnione integracje – a do tego bateria, ekran, sieć, powiadomienia i SMS. Czarno-biały interfejs w stylu OpenPDF, bez reklam, śledzenia i konta. Rutyny zostają w telefonie.
 
@@ -97,3 +110,14 @@ Podpis z sekretów `SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`, `SIGNING
 ---
 
 Pomysł i wykonanie: **Adam Rędzikowski** · [redzikowski.com](https://redzikowski.com) · [☕ Postaw kawę](https://buycoffee.to/adamredzikowski)
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenRoutine – Android" width="400">
+  <img src="docs/posters/windows.png" alt="OpenRoutine – Windows" width="400">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/openroutine">redzikowski.com/portfolio/openroutine</a></p>
+<!-- posters:end -->
