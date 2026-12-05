@@ -23,6 +23,7 @@ import androidx.compose.material.icons.rounded.BugReport
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Coffee
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.ContentCopy
 import androidx.compose.material.icons.rounded.DataObject
 import androidx.compose.material.icons.rounded.Download
@@ -65,6 +66,7 @@ import java.time.LocalDate
 const val AUTHOR = "Adam Rędzikowski"
 const val AUTHOR_URL = "https://redzikowski.com"
 const val COFFEE_URL = "https://buycoffee.to/adamredzikowski"
+const val PAYPAL_URL = "https://paypal.me/AdamRedzikowski"
 
 @Composable
 fun MoreScreen(vm: AppViewModel) {
@@ -173,6 +175,7 @@ fun MoreScreen(vm: AppViewModel) {
                 ActionRow(Icons.Rounded.BugReport, com.blacksingularities.openroutine.feedback.FeedbackText.entryTitle, com.blacksingularities.openroutine.feedback.FeedbackText.entrySubtitle) { open() }
             }
             ActionRow(Icons.Rounded.Coffee, "Postaw kawę", "Wesprzyj rozwój na buycoffee.to") { uri.openUri(COFFEE_URL) }
+            ActionRow(Icons.Rounded.Payments, "PayPal", "Wesprzyj rozwój przez PayPal") { uri.openUri(PAYPAL_URL) }
         }
 
         Row(Modifier.fillMaxWidth().padding(bottom = 20.dp), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {

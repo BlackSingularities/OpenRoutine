@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://redzikowski.com/portfolio/openroutine"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenRoutine?label=download&color=fe7d37&filter=v*"></a>
   <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <a href="https://paypal.me/AdamRedzikowski"><img alt="support PayPal" src="https://img.shields.io/badge/support-PayPal-0070ba"></a>
   <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
   <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
 </p>
@@ -109,7 +110,7 @@ Podpis z sekretów `SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`, `SIGNING
 
 ---
 
-Pomysł i wykonanie: **Adam Rędzikowski** · [redzikowski.com](https://redzikowski.com) · [☕ Postaw kawę](https://buycoffee.to/adamredzikowski)
+Pomysł i wykonanie: **Adam Rędzikowski** · [redzikowski.com](https://redzikowski.com) · [☕ Postaw kawę](https://buycoffee.to/adamredzikowski) · [PayPal](https://paypal.me/AdamRedzikowski)
 
 ## Plakaty
 

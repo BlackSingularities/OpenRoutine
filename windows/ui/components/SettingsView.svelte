@@ -165,6 +165,7 @@
         <button class="btn ghost sm" onclick={() => openUrl("mailto:kontakt@redzikowski.com")}><Icon name="mail" size={13} />kontakt@redzikowski.com</button>
         <button class="btn ghost sm" onclick={() => openFeedback()}><Icon name="message" size={13} />Zgłoś błąd lub sugestię</button>
         <button class="btn ghost sm" onclick={() => openUrl("https://buycoffee.to/adamredzikowski")}><Icon name="coffee" size={13} />Postaw kawę</button>
+        <button class="btn ghost sm" onclick={() => openUrl("https://paypal.me/AdamRedzikowski")}>PayPal</button>
       </div>
       <p class="note">Pomysł i wykonanie: Adam Rędzikowski · redzikowski.com. Bez reklam, śledzenia i konta – rutyny zostają na tym komputerze.</p>
       <button class="btn ghost sm quit" onclick={() => api.quit()}><Icon name="power" size={13} />Zakończ OpenRoutine (zatrzymuje rutyny)</button>
